@@ -9,8 +9,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        base: "#0d0d0d",
+        lime: "#c8ff00",
+        coral: "#ff5c3a",
+        sky: "#5ce1e6",
+        neutral: "#8a8a8a",
+      },
+      fontFamily: {
+        display: ["var(--font-syne)"],
+        body: ["var(--font-dm-sans)"],
+        mono: ["var(--font-jetbrains-mono)"],
       },
     },
   },
